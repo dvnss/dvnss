@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Devansh Gupta</title>
+  <desc id="d">Medical student who builds apps with Flutter and Dart. A heartbeat trace runs along the bottom.</desc>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#D6E7E2" stroke-width="1"/></pattern>
+    <clipPath id="k"><rect x="2" y="2" width="1196" height="416" rx="19"/></clipPath>
+  </defs>
+  <style>
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:23px;white-space:pre}
+    .p{stroke-dasharray:1000;animation:draw 3s ease-out backwards}
+    @keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.p{animation:none}}
+  </style>
+  <rect x="1" y="1" width="1198" height="418" rx="20" fill="#F1F8F6" stroke="#C3DAD4" stroke-width="2"/>
+  <g clip-path="url(#k)">
+    <rect y="288" width="1200" height="132" fill="url(#g)"/>
+    <path class="p" pathLength="1000" d="M0 362H150l14-12 14 12h20l8 9 14-70 16 94 10-33h26l18-18 20 18H550l14-12 14 12h20l8 9 14-70 16 94 10-33h26l18-18 20 18H950l14-12 14 12h20l8 9 14-70 16 94 10-33h26l18-18 20 18H1200" fill="none" stroke="#D43D51" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g class="s">
+    <text x="64" y="124" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#0C2B2A">Devansh</text>
+    <text x="64" y="208" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#00736B">Gupta</text>
+    <text x="66" y="260" font-size="27" fill="#466461">Medical student who builds apps</text>
+  </g>
+  <rect x="600" y="44" width="544" height="220" rx="14" fill="#FFFFFF" stroke="#C3DAD4" stroke-width="2"/>
+  <g class="m" fill="#0C2B2A">
+    <text x="636" y="92" xml:space="preserve"><tspan fill="#00736B">MedicalStudent</tspan>(</text>
+    <text x="636" y="128" xml:space="preserve">  name: <tspan fill="#A8324A">'Devansh Gupta'</tspan>,</text>
+    <text x="636" y="164" xml:space="preserve">  studies: <tspan fill="#A8324A">'medicine'</tspan>,</text>
+    <text x="636" y="200" xml:space="preserve">  buildsWith: [<tspan fill="#00736B">Flutter</tspan>, <tspan fill="#00736B">Dart</tspan>],</text>
+    <text x="636" y="236">);</text>
+  </g>
+</svg>
