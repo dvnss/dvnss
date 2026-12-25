@@ -1,16 +1,16 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Devansh Gupta. Medical student who builds apps." width="100%">
+</picture>
 
-<!--
-**dvnss/dvnss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Devansh 🩺
 
-Here are some ideas to get you started:
+I'm a medical student who also builds app interfaces with **Flutter** and **Dart**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Flutter](assets/flutter.svg)
+![Dart](assets/dart.svg)
+
+### Project
+
+**[Landing page rebuild in Flutter Web](https://github.com/dvnss/dvnss.github.io)**<br>
+A practice project recreating LinkedIn's landing page, with a navigation bar, sign-in form and illustrated hero section. Not affiliated with LinkedIn.
